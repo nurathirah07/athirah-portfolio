@@ -94,6 +94,51 @@
     }
   },
   {
+    "slug": "rentngo",
+    "title": "RentNGo",
+    "year": "2025",
+    "kind": "Academic Project",
+    "summary": "Car rental booking with no double bookings, thanks to real-time availability checks, plus secure login and an admin dashboard.",
+    "tech": [
+      "PHP",
+      "TypeScript",
+      "CSS",
+      "MySQL"
+    ],
+    "platform": "web",
+    "shots": [
+      {
+        "src": "/images/work/uploads/rentngo-11ecc0e5.webp",
+        "width": 1600,
+        "height": 888,
+        "alt": "RentNGo screenshot"
+      },
+      {
+        "src": "/images/work/uploads/rentngo-8a709922.webp",
+        "width": 1600,
+        "height": 888,
+        "alt": "RentNGo screenshot"
+      },
+      {
+        "src": "/images/work/uploads/rentngo-554e0321.webp",
+        "width": 1600,
+        "height": 891,
+        "alt": "RentNGo screenshot"
+      },
+      {
+        "src": "/images/work/uploads/rentngo-50bf2618.webp",
+        "width": 1600,
+        "height": 885,
+        "alt": "RentNGo screenshot"
+      }
+    ],
+    "video": {
+      "mp4": "/videos/rentngo.mp4",
+      "poster": "/videos/rentngo-poster.webp",
+      "webm": "/videos/rentngo.webm"
+    }
+  },
+  {
     "slug": "turboprint",
     "title": "TurboPrint",
     "year": "2026",
@@ -163,51 +208,6 @@
       }
     ],
     "link": "https://turboprint.astrading-trg.workers.dev/"
-  },
-  {
-    "slug": "rentngo",
-    "title": "RentNGo",
-    "year": "2025",
-    "kind": "Academic Project",
-    "summary": "Car rental booking with no double bookings, thanks to real-time availability checks, plus secure login and an admin dashboard.",
-    "tech": [
-      "PHP",
-      "TypeScript",
-      "CSS",
-      "MySQL"
-    ],
-    "platform": "web",
-    "shots": [
-      {
-        "src": "/images/work/uploads/rentngo-11ecc0e5.webp",
-        "width": 1600,
-        "height": 888,
-        "alt": "RentNGo screenshot"
-      },
-      {
-        "src": "/images/work/uploads/rentngo-8a709922.webp",
-        "width": 1600,
-        "height": 888,
-        "alt": "RentNGo screenshot"
-      },
-      {
-        "src": "/images/work/uploads/rentngo-554e0321.webp",
-        "width": 1600,
-        "height": 891,
-        "alt": "RentNGo screenshot"
-      },
-      {
-        "src": "/images/work/uploads/rentngo-50bf2618.webp",
-        "width": 1600,
-        "height": 885,
-        "alt": "RentNGo screenshot"
-      }
-    ],
-    "video": {
-      "mp4": "/videos/rentngo.mp4",
-      "poster": "/videos/rentngo-poster.webp",
-      "webm": "/videos/rentngo.webm"
-    }
   },
   {
     "slug": "biteright",
