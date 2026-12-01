@@ -455,7 +455,12 @@
         "alt": "TurboPrint screenshot"
       }
     ],
-    "link": "https://turboprint.astrading-trg.workers.dev/"
+    "link": "https://turboprint.astrading-trg.workers.dev/",
+    "video": {
+      "mp4": "/videos/turboprint.mp4",
+      "poster": "/videos/turboprint-poster.webp",
+      "webm": "/videos/turboprint.webm"
+    }
   },
   {
     "slug": "weddingsnap",
