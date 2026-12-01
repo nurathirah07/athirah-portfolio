@@ -1,76 +1,5 @@
 [
   {
-    "slug": "turboprint",
-    "title": "TurboPrint",
-    "year": "2026",
-    "kind": "Internship",
-    "summary": "A modern product catalogue website for TurboPrint, a jersey and custom apparel brand. Customers can browse products and contact the shop straight away through WhatsApp or Facebook.",
-    "tech": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Supabase"
-    ],
-    "platform": "web",
-    "shots": [
-      {
-        "src": "/images/work/uploads/turboprint-6b1e3e50.webp",
-        "width": 1600,
-        "height": 860,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-084a7e52.webp",
-        "width": 1600,
-        "height": 887,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-9033431b.webp",
-        "width": 1600,
-        "height": 846,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-d625dbcc.webp",
-        "width": 1600,
-        "height": 893,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-1e9ec2b8.webp",
-        "width": 1600,
-        "height": 895,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-4caf3ffb.webp",
-        "width": 1600,
-        "height": 886,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-745895bc.webp",
-        "width": 1600,
-        "height": 883,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-db3f2c3b.webp",
-        "width": 1600,
-        "height": 889,
-        "alt": "TurboPrint screenshot"
-      },
-      {
-        "src": "/images/work/uploads/turboprint-c3ffbd16.webp",
-        "width": 1600,
-        "height": 885,
-        "alt": "TurboPrint screenshot"
-      }
-    ],
-    "link": "https://turboprint.astrading-trg.workers.dev/"
-  },
-  {
     "slug": "cozy-crumb",
     "title": "Cozy Crumb",
     "year": "2025",
@@ -163,6 +92,77 @@
       "poster": "/videos/cozy-crumb-poster.webp",
       "webm": "/videos/cozy-crumb.webm"
     }
+  },
+  {
+    "slug": "turboprint",
+    "title": "TurboPrint",
+    "year": "2026",
+    "kind": "Internship",
+    "summary": "A modern product catalogue website for TurboPrint, a jersey and custom apparel brand. Customers can browse products and contact the shop straight away through WhatsApp or Facebook.",
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase"
+    ],
+    "platform": "web",
+    "shots": [
+      {
+        "src": "/images/work/uploads/turboprint-6b1e3e50.webp",
+        "width": 1600,
+        "height": 860,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-084a7e52.webp",
+        "width": 1600,
+        "height": 887,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-9033431b.webp",
+        "width": 1600,
+        "height": 846,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-d625dbcc.webp",
+        "width": 1600,
+        "height": 893,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-1e9ec2b8.webp",
+        "width": 1600,
+        "height": 895,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-4caf3ffb.webp",
+        "width": 1600,
+        "height": 886,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-745895bc.webp",
+        "width": 1600,
+        "height": 883,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-db3f2c3b.webp",
+        "width": 1600,
+        "height": 889,
+        "alt": "TurboPrint screenshot"
+      },
+      {
+        "src": "/images/work/uploads/turboprint-c3ffbd16.webp",
+        "width": 1600,
+        "height": 885,
+        "alt": "TurboPrint screenshot"
+      }
+    ],
+    "link": "https://turboprint.astrading-trg.workers.dev/"
   },
   {
     "slug": "rentngo",
