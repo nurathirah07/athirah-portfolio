@@ -139,6 +139,72 @@
     }
   },
   {
+    "slug": "biteright",
+    "title": "BiteRight",
+    "year": "2026",
+    "kind": "Final Year Project",
+    "summary": "Scan an ingredient label and this mobile app warns you about allergens that matter to your own diet.",
+    "tech": [
+      "Flutter",
+      "Flask",
+      "Firestore",
+      "OCR",
+      "NLP",
+      "scikit-learn"
+    ],
+    "platform": "mobile",
+    "shots": [
+      {
+        "src": "/images/work/uploads/biteright-22a3701e.webp",
+        "width": 577,
+        "height": 1163,
+        "alt": "BiteRight screenshot"
+      },
+      {
+        "src": "/images/work/uploads/biteright-dd31d892.webp",
+        "width": 621,
+        "height": 1253,
+        "alt": "BiteRight screenshot"
+      },
+      {
+        "src": "/images/work/uploads/biteright-a85b2386.webp",
+        "width": 584,
+        "height": 1176,
+        "alt": "BiteRight screenshot"
+      },
+      {
+        "src": "/images/work/uploads/biteright-629f9223.webp",
+        "width": 621,
+        "height": 1257,
+        "alt": "BiteRight screenshot"
+      },
+      {
+        "src": "/images/work/uploads/biteright-416acd36.webp",
+        "width": 618,
+        "height": 1248,
+        "alt": "BiteRight screenshot"
+      },
+      {
+        "src": "/images/work/uploads/biteright-5a892ba2.webp",
+        "width": 575,
+        "height": 1172,
+        "alt": "BiteRight screenshot"
+      },
+      {
+        "src": "/images/work/uploads/biteright-a0430f26.webp",
+        "width": 577,
+        "height": 1163,
+        "alt": "BiteRight screenshot"
+      }
+    ],
+    "link": "https://biteright-app.web.app/#/home",
+    "video": {
+      "mp4": "/videos/biteright.mp4",
+      "poster": "/videos/biteright-poster.webp",
+      "webm": "/videos/biteright.webm"
+    }
+  },
+  {
     "slug": "turboprint",
     "title": "TurboPrint",
     "year": "2026",
@@ -208,72 +274,6 @@
       }
     ],
     "link": "https://turboprint.astrading-trg.workers.dev/"
-  },
-  {
-    "slug": "biteright",
-    "title": "BiteRight",
-    "year": "2026",
-    "kind": "Final Year Project",
-    "summary": "Scan an ingredient label and this mobile app warns you about allergens that matter to your own diet.",
-    "tech": [
-      "Flutter",
-      "Flask",
-      "Firestore",
-      "OCR",
-      "NLP",
-      "scikit-learn"
-    ],
-    "platform": "mobile",
-    "shots": [
-      {
-        "src": "/images/work/uploads/biteright-22a3701e.webp",
-        "width": 577,
-        "height": 1163,
-        "alt": "BiteRight screenshot"
-      },
-      {
-        "src": "/images/work/uploads/biteright-dd31d892.webp",
-        "width": 621,
-        "height": 1253,
-        "alt": "BiteRight screenshot"
-      },
-      {
-        "src": "/images/work/uploads/biteright-a85b2386.webp",
-        "width": 584,
-        "height": 1176,
-        "alt": "BiteRight screenshot"
-      },
-      {
-        "src": "/images/work/uploads/biteright-629f9223.webp",
-        "width": 621,
-        "height": 1257,
-        "alt": "BiteRight screenshot"
-      },
-      {
-        "src": "/images/work/uploads/biteright-416acd36.webp",
-        "width": 618,
-        "height": 1248,
-        "alt": "BiteRight screenshot"
-      },
-      {
-        "src": "/images/work/uploads/biteright-5a892ba2.webp",
-        "width": 575,
-        "height": 1172,
-        "alt": "BiteRight screenshot"
-      },
-      {
-        "src": "/images/work/uploads/biteright-a0430f26.webp",
-        "width": 577,
-        "height": 1163,
-        "alt": "BiteRight screenshot"
-      }
-    ],
-    "link": "https://biteright-app.web.app/#/home",
-    "video": {
-      "mp4": "/videos/biteright.mp4",
-      "poster": "/videos/biteright-poster.webp",
-      "webm": "/videos/biteright.webm"
-    }
   },
   {
     "slug": "hq-inventory",
