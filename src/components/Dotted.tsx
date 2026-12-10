@@ -111,21 +111,39 @@ export default function Dotted({ source, gap = 4, dot = 2, color = "rgb(243 239 
       keep(points);
     };
 
+    // While the page scrolls, the dots don't react to the mouse (they only
+    // settle), so scrolling past the hero doesn't redraw thousands of dots a frame.
+    let scrolledAt = -1e9;
+    let settle: ReturnType<typeof setTimeout> | undefined;
+    const onScroll = () => {
+      scrolledAt = performance.now();
+      clearTimeout(settle);
+      settle = setTimeout(schedule, 160); // react again once it stops
+    };
+    let lastLx = NaN;
+    let lastLy = NaN;
+
     const frame = () => {
       raf = 0;
       if (!visible) return;
       const r = c.getBoundingClientRect();
       const px = pointer.x - r.left;
       const py = pointer.y - r.top;
-      const near = px > -radius && py > -radius && px < r.width + radius && py < r.height + radius;
+      const scrolling = performance.now() - scrolledAt < 150;
+      const near = !scrolling && px > -radius && py > -radius && px < r.width + radius && py < r.height + radius;
       if (!moving && !near) return;
+      const scaleX = r.width / w || 1; // the host may be scaled (parallax); keep the pointer in its own units
+      const lx = px / scaleX;
+      const ly = py / scaleX;
+      // Nothing settling and the pointer hasn't moved over the dots: the
+      // picture is already right, so stop until the mouse moves again.
+      if (!moving && Math.abs(lx - lastLx) < 0.5 && Math.abs(ly - lastLy) < 0.5) return;
+      lastLx = lx;
+      lastLy = ly;
 
       ctx.clearRect(0, 0, w, h);
       ctx.fillStyle = color;
       let still = true;
-      const scaleX = r.width / w || 1; // the host may be scaled (parallax); keep the pointer in its own units
-      const lx = px / scaleX;
-      const ly = py / scaleX;
       for (let i = 0; i < hx.length; i++) {
         let x = hx[i] + dx[i];
         let y = hy[i] + dy[i];
@@ -174,6 +192,7 @@ export default function Dotted({ source, gap = 4, dot = 2, color = "rgb(243 239 
     const resize = new ResizeObserver(() => void layout());
     resize.observe(host);
     window.addEventListener("pointermove", move, { passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
     document.documentElement.addEventListener("pointerleave", gone);
     // A finger that lifts (or starts scrolling the page) is gone too. Without this
     // the dots kept "seeing" the last touch and redrew every frame, slowing phones.
@@ -183,9 +202,11 @@ export default function Dotted({ source, gap = 4, dot = 2, color = "rgb(243 239 
     return () => {
       stopped = true;
       cancelAnimationFrame(raf);
+      clearTimeout(settle);
       seen.disconnect();
       resize.disconnect();
       window.removeEventListener("pointermove", move);
+      window.removeEventListener("scroll", onScroll);
       document.documentElement.removeEventListener("pointerleave", gone);
       window.removeEventListener("pointerup", lifted);
       window.removeEventListener("pointercancel", lifted);

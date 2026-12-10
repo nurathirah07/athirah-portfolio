@@ -41,7 +41,7 @@ export default function Footer() {
       {showCard && (
         <Reveal>
           <div className="glass relative grid gap-12 overflow-hidden rounded-[2rem] p-8 md:p-14 lg:grid-cols-[1.5fr_1fr] lg:gap-16">
-            <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.18),transparent)] blur-2xl" />
+            <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.18),rgb(224_202_60/0.07)_50%,transparent)]" />
 
             <div className="relative">
               <h2 className="max-w-xl font-display text-4xl leading-[1.05] md:text-6xl">

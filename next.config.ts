@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
     qualities: [75, 90],
   },
   partialPrefetching: true,
+  // `SOURCEMAPS=1 npm run build` adds browser source maps, for profiling a
+  // production build (which component is slow). Off for the real site.
+  productionBrowserSourceMaps: process.env.SOURCEMAPS === "1",
   // The font's name carries its version (manrope-latin-v1), so browsers may
   // keep it for a year instead of asking again on every visit. Make a new
   // version's file under a new name.

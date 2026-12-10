@@ -51,13 +51,20 @@ function MouseCursor() {
       y.set(lastY);
       update(e.target as Element);
     };
-    // The page can scroll under a still mouse, so re-check what's beneath it.
+    // The page can scroll under a still mouse, so re-check what's beneath it
+    // once the scrolling pauses. (Checking on every scroll event made the
+    // browser work out the whole layout again each frame: scrolling stuttered.)
+    let settle: ReturnType<typeof setTimeout> | undefined;
     const scroll = () => {
-      if (lastX >= 0) update(document.elementFromPoint(lastX, lastY));
+      clearTimeout(settle);
+      settle = setTimeout(() => {
+        if (lastX >= 0) update(document.elementFromPoint(lastX, lastY));
+      }, 120);
     };
     window.addEventListener("mousemove", move);
     window.addEventListener("scroll", scroll, { passive: true });
     return () => {
+      clearTimeout(settle);
       window.removeEventListener("mousemove", move);
       window.removeEventListener("scroll", scroll);
       root.classList.remove("has-cursor");

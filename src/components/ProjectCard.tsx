@@ -19,7 +19,7 @@ function Media({ p }: { p: Project }) {
   return (
     <div className="relative h-56 overflow-hidden rounded-2xl border border-cream/10 bg-[#04170e] md:h-60">
       <div aria-hidden className="tech-grid absolute inset-0 opacity-60" />
-      <div aria-hidden className="absolute inset-x-[15%] top-[20%] h-full rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.16),transparent)] blur-2xl" />
+      <div aria-hidden className="absolute inset-x-[15%] top-[20%] h-full rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.16),rgb(224_202_60/0.06)_50%,transparent)]" />
 
       {p.video ? (
         // With a reel: it fills the whole picture area (the reel already shows the

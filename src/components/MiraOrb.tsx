@@ -213,7 +213,7 @@ export default function MiraOrb({
           <motion.span
             aria-hidden
             style={{ opacity: glow }}
-            className="pointer-events-none absolute inset-[-28%] rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.35),rgb(47_179_160/0.2)_50%,transparent)] blur-2xl"
+            className="pointer-events-none absolute inset-[-28%] rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.35),rgb(47_179_160/0.2)_50%,rgb(47_179_160/0.07)_75%,transparent)]"
           />
 
           {/* The glass: a thick, clear rim that wobbles like water */}

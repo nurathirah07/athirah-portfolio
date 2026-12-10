@@ -48,7 +48,7 @@ export default function WorkBackdrop() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_75%_65%_at_50%_50%,transparent_30%,rgb(0_15_8/0.75))]" />
       {!phone && (
         <>
-          <div className="drift-b absolute -right-[12%] top-[10%] h-[80%] w-[50%] rounded-full bg-[radial-gradient(closest-side,rgb(62_47_91/0.55),transparent)] blur-3xl" />
+          <div className="drift-b absolute -right-[12%] top-[10%] h-[80%] w-[50%] rounded-full bg-[radial-gradient(closest-side,rgb(62_47_91/0.55),rgb(62_47_91/0.2)_50%,transparent)]" />
           <div className="absolute inset-0 grain" />
 
           {/* Dots that only show near the cursor */}
@@ -60,7 +60,7 @@ export default function WorkBackdrop() {
           {/* Light that follows the cursor */}
           <motion.div
             style={{ x, y }}
-            className="absolute left-0 top-0 h-[36rem] w-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.14),rgb(19_111_99/0.12)_55%,transparent)] blur-2xl"
+            className="absolute left-0 top-0 h-[36rem] w-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.14),rgb(19_111_99/0.1)_55%,rgb(19_111_99/0.04)_75%,transparent)]"
           />
         </>
       )}

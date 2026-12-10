@@ -112,7 +112,7 @@ function PhoneCollage({ shots }: { shots: Shot[] }) {
   const side = "absolute top-1/2 h-[80%] -translate-x-1/2 -translate-y-1/2";
   return (
     <div className="relative h-full min-h-44">
-      <div aria-hidden className="absolute inset-[10%] rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.16),transparent)] blur-2xl" />
+      <div aria-hidden className="absolute inset-[10%] rounded-full bg-[radial-gradient(closest-side,rgb(224_202_60/0.16),rgb(224_202_60/0.06)_50%,transparent)]" />
       {left && (
         <div className={`${side} left-[24%]`}>
           <div className="h-full -rotate-6 opacity-90 transition-transform duration-700 ease-out group-hover:-translate-x-4 group-hover:-rotate-9">

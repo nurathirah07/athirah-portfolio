@@ -305,6 +305,8 @@ the section 1 rules won:
 - **Touch:** no hover-only content. Anything revealed on hover must be visible or reachable by tap on phones.
 - **Keyboard:** each hover effect has a `:focus-visible` / `group-focus-within` match. Gold focus ring (global `:focus-visible`).
 - Animate only `transform`, `opacity` and `clip-path`. Use `will-change` only on elements that animate on scroll (as in `ProjectStack`).
+- No `blur-*` on decorative glows: a soft `radial-gradient(closest-side, …, transparent)` with a middle stop looks the same and costs nothing. A blurred glow is redrawn by the graphics chip on every frame while the page scrolls (the footer's alone cost about 4 fps on desktop). Keep blur only where it shapes real content (a photo's blurred backdrop, Mira's orb).
+- Nothing heavy in a `scroll` listener (no `elementFromPoint`, `getBoundingClientRect` or redraws): wait for the scrolling to pause, as `Cursor` and `Dotted` do.
 - Images through `next/image` with real `sizes`. Gallery tiles are lazy.
 - **Video:** only through `VideoBackdrop`; muted, `playsInline`, `preload="none"`, poster always set, at most 2 playing, paused off screen and in hidden tabs, poster only for reduced motion and Save-Data. A reel is never the only place information appears (it's `aria-hidden`; the text says what it shows).
 - After each change, run `npx tsc --noEmit -p .` and `npx eslint src scripts`, and `npm test` if you touched `src/lib/machine.ts`.
