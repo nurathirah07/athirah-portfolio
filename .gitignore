@@ -61,3 +61,6 @@ next-env.d.ts
 
 # Half-written reels while scripts/reel/make_reel.py is rendering
 /public/videos/.tmp-*
+
+# Local editor tool session (holds a token): never commit
+.firebridge/
