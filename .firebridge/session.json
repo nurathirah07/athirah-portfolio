@@ -1,11 +1,11 @@
 {
   "version": "1.0",
-  "pid": 20056,
+  "pid": 21276,
   "transport": "streamable-http",
-  "url": "http://127.0.0.1:59506/mcp",
-  "sessionToken": "0c3a75a3377a2ac214c87a82abf55251408085a1e23d4a19d225f37c6915ab7b",
+  "url": "http://127.0.0.1:64728/mcp",
+  "sessionToken": "464fd0dd572b93ee897fae0551a41fb09c66b2aec0e3a85b264e4416af860066",
   "workspaceFolders": [
     "c:\\Users\\Nur\\OneDrive\\Documents\\html files\\athirah-portfolio"
   ],
-  "createdAt": "2026-12-01T07:14:36.765Z"
+  "createdAt": "2026-12-10T02:42:52.303Z"
 }
