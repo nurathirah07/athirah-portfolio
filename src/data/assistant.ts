@@ -7,14 +7,18 @@
 
 export const assistantName = "Mira";
 
-// Her voice: a blend of Kokoro voices, and how fast she talks. The blend keeps
-// af_heart's clear, bright sound and borrows af_sarah's lively ups and downs;
-// a little extra speed makes her sound upbeat. Weights should add up to 1.
-// Other female voices: af_bella, af_nicole, af_sky, af_nova, af_aoede, af_kore
-// (American), bf_emma, bf_isabella (British). Run `npm run voice` after changing.
+// Her voice: ElevenLabs' "Jessica - Playful, Bright, Warm" (young, American),
+// recorded by `npm run voice` with ELEVENLABS_API_KEY in .env.local.
+// Changing anything here re-records every line (about 3,500 ElevenLabs credits).
+// Another voice: copy its ID from ElevenLabs (My Voices or the Voice Library).
+// settings: stability (lower sounds livelier), style (higher is more
+// expressive), speed (0.7 to 1.2).
 export const voice = {
-  mix: [["af_heart", 0.6], ["af_sarah", 0.4]] as [string, number][],
-  speed: 1.12,
+  provider: "elevenlabs",
+  name: "Jessica",
+  voiceId: "cgSgspJ2msm6clMCkdW9",
+  model: "eleven_multilingual_v2",
+  settings: { stability: 0.45, similarity_boost: 0.8, style: 0.3, use_speaker_boost: true, speed: 1 },
 };
 
 // How soon you promise to reply. Mira says this at the end, so keep it true.

@@ -40,7 +40,7 @@ The admin signs in wherever `ADMIN_PASSWORD` is set (at least 8 characters local
 ## Checks
 
 - `npm test`: Mira's machines, question order and written replies, that every line she says has a recording, the smaller machines, and the visitor log's wording and sums. No browser needed; run it after any change to `src/lib/mira*`, `src/lib/machine.ts` or `src/data/assistant.ts`.
-- `npm run voice`: records new or changed lines from `src/data/assistant.ts` in Mira's voice (also runs before `npm run dev`). A line without a recording is spoken in a fallback voice, and `npm test` fails.
+- `npm run voice`: records new or changed lines from `src/data/assistant.ts` in Mira's voice, with ElevenLabs (`voice` in that file; needs `ELEVENLABS_API_KEY` in `.env.local`; MP3s in `public/audio/mira`). It also runs before `npm run dev`, and only spends credits on new or changed lines; changing `voice` re-records all of them. A line without a recording is spoken in a fallback voice, and `npm test` fails.
 - `npx tsc --noEmit -p .` and `npx eslint src scripts` must both be clean.
 
 ## Commits
