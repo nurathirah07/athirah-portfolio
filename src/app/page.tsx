@@ -16,11 +16,11 @@ const SECTION = "mt-28 lg:mt-40";
 // The home page: who I am in one screen, a short introduction, three featured
 // projects, a band of screens from every project, what I build, and the tools I use.
 export default function Home() {
-  // The newest chapter of the About page's journey is what she is doing now.
-  const now = site.journey[site.journey.length - 1];
+  // The newest chapter of the About page's journey: her latest role.
+  const latest = site.journey[site.journey.length - 1];
   const gallery = galleryImages();
   const facts = [
-    { label: "Now", value: `${now.role.split(",")[0]} at ${now.org}` },
+    { label: "Latest role", value: `${latest.role.split(",")[0]} at ${latest.org}` },
     { label: "Based in", value: site.location },
     { label: "Builds", value: "Web, mobile and AI systems" },
   ];
