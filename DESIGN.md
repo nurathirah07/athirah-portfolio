@@ -270,8 +270,11 @@ title over it), the first frame works as the poster, and no visitor or customer 
 3. ~~**6.4** Reels in the `/work` cards, the `ProjectIntro` stage and the home `ProjectCard` hover~~, plus the
    previous/next links. Done. The stage's blurred background uses the reel's poster (not a second playing video),
    so it doesn't count toward the 2-playing limit.
-4. **3** Copy pass in `site.ts` and `projects.json` in the new voice. **Waiting for Athirah to approve the wording**,
-   and for the facts the `story` lines need (who uses each project, what happened after).
+4. **3** Copy pass in `site.ts` and `projects.json` in the new voice. Started in Dec 2026 for a UI/UX frontend role:
+   the role, hero line, statement, services and skills lead with UI/UX and frontend work, the projects run strongest
+   first (the home page features the first three), and HQ Inventory, TurboPrint and BiteRight have `story` lines,
+   shown on their project pages under "How it came together" (`StoryLines` in `app/work/[slug]/page.tsx`).
+   **Still waiting for the facts the other projects' `story` lines need** (who uses each project, what happened after).
 5. ~~**5.1–5.2** The dock and the Code view.~~ Built, then removed at Athirah's request (see 5.1–5.2).
 6. ~~**6.2** Phone and "both" layouts in the generator.~~ Done. Still to do: live recordings where a project can run locally.
    The generator converts frames to the standard ("tv") colour range: without it some ffmpeg builds produce VP9

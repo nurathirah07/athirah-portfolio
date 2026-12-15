@@ -7,7 +7,7 @@ import RollText from "@/components/RollText";
 import ShotRail from "@/components/ShotRail";
 import TransitionLink from "@/components/TransitionLink";
 import VideoBackdrop from "@/components/VideoBackdrop";
-import { projects, site, type Project } from "@/data/site";
+import { projects, site, type Project, type Story } from "@/data/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -61,6 +61,35 @@ function Neighbour({ project, label, arrow }: { project: Project; label: string;
   );
 }
 
+const STORY_LINES = [
+  ["problem", "The problem"],
+  ["built", "What I built"],
+  ["outcome", "What happened"],
+] as const;
+
+// The project's three short lines under its opening screen: the heading on the
+// left, and on the right each line beside a small caption naming it, rising
+// into view one after another.
+function StoryLines({ story }: { story: Story }) {
+  return (
+    <section aria-labelledby="story-title" className="mt-20 grid gap-8 lg:mt-28 lg:grid-cols-[1fr_1.7fr] lg:gap-20">
+      <Reveal>
+        <h2 id="story-title" className="font-display text-3xl md:text-5xl">
+          <RiseText text="How it came together" />
+        </h2>
+      </Reveal>
+      <dl className="border-t border-cream/12">
+        {STORY_LINES.map(([key, label], i) => (
+          <Reveal key={key} delay={i * 0.08} className="grid gap-2 border-b border-cream/12 py-6 md:grid-cols-[9rem_1fr] md:gap-8">
+            <dt className="font-accent text-sm text-cream/70">{label}</dt>
+            <dd className="max-w-2xl text-[15px] leading-relaxed text-cream/90 md:text-lg md:text-cream/85">{story[key]}</dd>
+          </Reveal>
+        ))}
+      </dl>
+    </section>
+  );
+}
+
 function Detail({ slug }: { slug: string }) {
   const index = projects.findIndex((p) => p.slug === slug);
   if (index < 0) notFound();
@@ -71,6 +100,8 @@ function Detail({ slug }: { slug: string }) {
   return (
     <>
       <ProjectIntro project={project} index={index} total={projects.length} />
+
+      {project.story && <StoryLines story={project.story} />}
 
       {project.shots.length > 1 && <ShotRail shots={project.shots} platform={project.platform} />}
 

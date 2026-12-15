@@ -22,7 +22,7 @@ export default function Home() {
   const facts = [
     { label: "Latest role", value: `${latest.role.split(",")[0]} at ${latest.org}` },
     { label: "Based in", value: site.location },
-    { label: "Builds", value: "Web, mobile and AI systems" },
+    { label: "Designs and builds", value: "Web interfaces, dashboards and apps" },
   ];
 
   return (

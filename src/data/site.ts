@@ -3,8 +3,8 @@ import projectData from "./projects.json";
 
 export const site = {
   name: "Nur Athirah Azmi",
-  role: "Software Developer",
-  tagline: "I build web and mobile systems that real businesses use every day, from stock control to AI that reads food labels.",
+  role: "UI/UX & Frontend Developer",
+  tagline: "I design and build the screens real businesses use every day, from stock dashboards to product catalogues.",
   location: "Terengganu, Malaysia",
   email: "athirahazmi77@gmail.com",
   // Links left empty stay hidden on the site until you fill them in.
@@ -22,18 +22,18 @@ export const site = {
   // empty on Vercel: its own address is used. Set it if you add a custom
   // domain, e.g. "https://athirahazmi.com".
   url: "",
-  heroLine: "Software Developer building web, mobile and AI systems",
-  statement: "I build web and mobile software for day-to-day business work, such as stock control, sales and repair tracking.",
-  expertiseIntro: "The kinds of work I take on.",
+  heroLine: "UI/UX and frontend developer who plans the screens, then builds them",
+  statement: "I design and build the screens small businesses run on every day: the stock dashboard, the sales report, the product catalogue. Each one starts with who will use it.",
+  expertiseIntro: "What I design and build, from the first layout in Figma to the finished, tested screen.",
   // `project` is the short name of the project that shows this service (its screenshot
   // appears on hover on the home page; `shot` picks which image, 0 = first).
   // `tools` are the names from `skills` below that are marked for it on the About page.
   services: [
-    { name: "Web Applications", detail: "Full-stack systems with Node.js, React, Next.js and Laravel.", project: "rentngo", shot: 0, tools: ["React", "Next.js", "JavaScript", "Tailwind CSS", "Node.js", "Laravel", "PHP", "Java", "MySQL"] },
-    { name: "Mobile Apps", detail: "Flutter apps backed by Flask APIs and Firestore.", project: "biteright", shot: 0, tools: ["Flutter", "Python", "Flask", "Firestore"] },
-    { name: "UI/UX Design", detail: "Page layouts, user flows and interface design for web and mobile apps.", project: "cozy-crumb", shot: 0, tools: ["Tailwind CSS", "React", "Flutter"] },
-    { name: "AI-Powered Features", detail: "OCR, NLP and machine learning features inside an app.", project: "biteright", shot: 3, tools: ["Python", "Flask", "OpenCV", "scikit-learn"] },
-    { name: "Database Design", detail: "Data models and queries in MySQL and Firestore.", project: "cozy-crumb", shot: 3, tools: ["MySQL", "Firestore"] },
+    { name: "UI/UX Design", detail: "Screens planned around each user role and workflow, laid out in Figma before I build them.", project: "hq-inventory", shot: 0, tools: ["Figma", "Tailwind CSS", "React", "Flutter"] },
+    { name: "Frontend Development", detail: "Responsive, accessible interfaces in React, Next.js and TypeScript, built from reusable components.", project: "turboprint", shot: 0, tools: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Git"] },
+    { name: "Dashboards & Admin Panels", detail: "Role-based dashboards, report tables and settings forms, connected to REST APIs.", project: "hq-inventory", shot: 4, tools: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Laravel", "MySQL", "Supabase"] },
+    { name: "Full-Stack Web Apps", detail: "Whole systems with Node.js, Laravel and PHP, from the database to the screen.", project: "nrts", shot: 0, tools: ["JavaScript", "Node.js", "Laravel", "PHP", "Java", "MySQL", "Supabase"] },
+    { name: "Mobile & AI Apps", detail: "Flutter apps on Flask APIs, with OCR, NLP and machine learning inside.", project: "biteright", shot: 0, tools: ["Flutter", "Python", "Flask", "Firestore", "OpenCV", "scikit-learn"] },
   ],
   // The About page scrolls through these in order, oldest first.
   journey: [
@@ -72,11 +72,11 @@ export const site = {
       org: "AS Tech Legacy",
       role: "Software Developer Intern, Kuala Terengganu",
       headline: "A software developer internship.",
-      body: "I turned client requirements into working features with Node.js, React and Laravel, then tested and improved them from client feedback. My main projects were an inventory system with POS integration and a repair tracking system built to replace an older desktop tool.",
-      tags: ["Node.js", "React", "Laravel", "Testing & Debugging", "User Guides"],
+      body: "I designed and built the front end of the HQ Inventory System, which staff now use every day. I gathered requirements from the General Manager and a business-unit head, then built role-based dashboards, reports and settings forms in React on a Node.js API. I also redesigned the Lucky Draw system and added a spinning wheel.",
+      tags: ["React", "Tailwind CSS", "Requirements Gathering", "API Integration", "Testing & Debugging"],
     },
   ],
-  skills: ["Node.js", "React", "Next.js", "Laravel", "PHP", "JavaScript", "Java", "Flutter", "Python", "Flask", "MySQL", "Firestore", "Tailwind CSS", "OpenCV", "scikit-learn"],
+  skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Figma", "Git", "Node.js", "Laravel", "PHP", "Java", "Flutter", "Python", "Flask", "MySQL", "Supabase", "Firestore", "OpenCV", "scikit-learn"],
 };
 
 
